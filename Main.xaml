@@ -1,0 +1,300 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:str="clr-namespace:System.Text.RegularExpressions;assembly=System.Text.RegularExpressions" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Globalization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1172,3082.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dtPhasen" />
+      <Variable x:TypeArguments="scg:List(s:DateTime)" Default="[New List(Of DateTime)]" Name="nextUpdates" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Firefox IT-Mitarbeiterinnen - Übersicht zu Mi" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="676.8,3059.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="Simulate" ScopeGuid="f7a63859-9050-4faf-8f4c-c7c576da7de0" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="643.2,2819.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:Int32" Default="0" Name="rowIndex" />
+              <Variable x:TypeArguments="x:String" Name="textValue" />
+              <Variable x:TypeArguments="x:String" Name="found" />
+              <Variable x:TypeArguments="s:DateTime" Name="dateValue" />
+              <Variable x:TypeArguments="x:Boolean" Name="parsedOk" />
+              <Variable x:TypeArguments="scg:IEnumerable(str:Match)" Name="regexResults" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dtPhasen]" DisplayName="Extract Table Data 'Extract Table Data'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Neue Spalte 0'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Column-0' attr='fulltext' /&gt;&lt;column name='Column-1' attr='fulltext' /&gt;&lt;column name='Column-2' attr='fulltext' name2='Column-2 Url' attr2='href' /&gt;&lt;column name='Column-3' attr='fulltext' name2='Column-3 Url' attr2='href' /&gt;&lt;/extract-table&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="609.6,189.6" sap2010:WorkflowViewState.IdRef="NExtractData_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="f7a63859-9050-4faf-8f4c-c7c576da7de0" Version="V5">
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable BrowserURL="https://it-services.muenchen.de/sp?id=kb_article&amp;sysparm_article=kb0016824&amp;sys_kb_id=17113b61c39bb65072c9716dc00131c0&amp;spa=1" ContentHash="jgC-9A3MA0Gqu2ssyWCXTw" DesignTimeRectangle="278, 601, 585, 614" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tag='TBODY' /&gt;" Guid="4e3f8b4d-6579-4406-9c32-4dd101c6165b" InformativeScreenshot="69de7ac975bfd104fa5c2a17fb9306db.png" Reference="nHBNU4xg9EWS_LcSIkGTiw/5Zzu-lTNoUKS6ad9FUG1lQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='IT-Mitarbeiter*innen - Übersicht zu Microsoft Windows Patchdays / Updates' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+            <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="609.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="[String.Join(Environment.NewLine, dtPhasen.AsEnumerable().Select(Function(r) String.Join(&quot; | &quot;, r.ItemArray)))]" />
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtPhasen]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="609.6,2103.2" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Text" sap:VirtualizedContainerService.HintSize="608,1921.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Assign sap:VirtualizedContainerService.HintSize="574.4,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[textValue]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[row("Column-3").ToString().Trim()]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <If Condition="[rowIndex = 0 AndAlso (String.IsNullOrWhiteSpace(textValue) OrElse Not Char.IsDigit(textValue(0)))]" sap:VirtualizedContainerService.HintSize="574.4,1748" sap2010:WorkflowViewState.IdRef="If_1">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="572.8,164.8" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="539.2,104.8" sap2010:WorkflowViewState.IdRef="Assign_2">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:Int32">[rowIndex]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:Int32">[rowIndex + 1]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="572.8,1453.6" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[String.IsNullOrWhiteSpace(textValue)]" sap:VirtualizedContainerService.HintSize="539.2,1393.6" sap2010:WorkflowViewState.IdRef="If_2">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="537.6,164.8" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="504,104.8" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:Int32">[rowIndex]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:Int32">[rowIndex + 1]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="537.6,1099.2" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:Matches FirstMatch="{x:Null}" DisplayName="Find Matching Patterns" sap:VirtualizedContainerService.HintSize="504,92" sap2010:WorkflowViewState.IdRef="Matches_1" Input="[textValue]" IsBuilderTabModified="False" Pattern="\d{2}\.\d{2}\.\d{2,4}" RegexOption="IgnoreCase, Compiled" Result="[regexResults]" />
+                                <If Condition="[regexResults.Any()]" sap:VirtualizedContainerService.HintSize="504,947.2" sap2010:WorkflowViewState.IdRef="If_3">
+                                  <If.Then>
+                                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="502.4,728" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Assign sap:VirtualizedContainerService.HintSize="468.8,113.6" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:String">[found]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:String">[regexResults.First().Value]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <Assign sap:VirtualizedContainerService.HintSize="468.8,113.6" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="s:DateTime">[dateValue]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="s:DateTime">[DateTime.ParseExact(found, {"dd.MM.yy","dd.MM.yyyy"}, System.Globalization.CultureInfo.InvariantCulture, Globalization.DateTimeStyles.None)]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <If Condition="[dateValue &gt;= DateTime.Now.Date]" sap:VirtualizedContainerService.HintSize="468.8,440.8" sap2010:WorkflowViewState.IdRef="If_4">
+                                        <If.Then>
+                                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="467.2,221.6" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <Assign sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_6">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="scg:List(s:DateTime)">[nextUpdates]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="scg:List(s:DateTime)">[nextUpdates.Concat({dateValue}).ToList()]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <ui:Break sap:VirtualizedContainerService.HintSize="433.6,48" sap2010:WorkflowViewState.IdRef="Break_1" />
+                                          </Sequence>
+                                        </If.Then>
+                                        <If.Else>
+                                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="467.2,89.6" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </If.Else>
+                                      </If>
+                                    </Sequence>
+                                  </If.Then>
+                                  <If.Else>
+                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="502.4,89.6" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </If.Else>
+                                </If>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+            <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="609.6,122.4" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="[String.Join(&quot;, &quot;, nextUpdates.Select(Function(d) d.ToString(&quot;dd.MM.yyyy&quot;)))]" />
+            <ui:SetAsset TimeoutMS="{x:Null}" AssetName="LHM_Update_Dates" DisplayName="Set Asset" FolderPath="Prod/ITM/rpa010_UpdateVM" sap:VirtualizedContainerService.HintSize="609.6,220" sap2010:WorkflowViewState.IdRef="SetAsset_1" Value="[If(nextUpdates IsNot Nothing AndAlso nextUpdates.Count &gt; 0,&#xA;    String.Join(&quot;,&quot;, nextUpdates.Select(Function(d) d.ToString(&quot;yyyy-MM-dd&quot;))),&#xA;    &quot;NoDatesFound&quot;)]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="6XaAwSrGEEeQtz9CqssYJw" IconBase64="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" InformativeScreenshot="28c52f0ca7ab6eb757d344503a504a20.jpg" Reference="nHBNU4xg9EWS_LcSIkGTiw/ndeyNNGNK0uHl6h6J7YpvA" Selector="&lt;html app='chrome.exe' title='IT-Mitarbeiter*innen - Übersicht zu Microsoft Windows Patchdays / Updates' /&gt;" Url="https://it-services.muenchen.de/sp?id=kb_article&amp;sysparm_article=kb0016824&amp;sys_kb_id=17113b61c39bb65072c9716dc00131c0&amp;spa=1" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

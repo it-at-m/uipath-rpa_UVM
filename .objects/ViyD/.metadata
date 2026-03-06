@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox IT-Mitarbeiterinnen - Übersicht zu Microsoft Windows Patchdays  Updates",
+  "Type": "App",
+  "Id": "ViyD_W8ErUK0D86njFQf-g",
+  "Reference": "nHBNU4xg9EWS_LcSIkGTiw/ViyD_W8ErUK0D86njFQf-g",
+  "Created": "2025-10-15T16:53:44.4817021Z",
+  "Updated": "2025-10-15T16:53:44.4817021Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

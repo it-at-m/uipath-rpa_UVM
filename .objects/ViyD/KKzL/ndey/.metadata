@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox IT-Mitarbeiterinnen - Übersicht zu Mi",
+  "Type": "Screen",
+  "Id": "ndeyNNGNK0uHl6h6J7YpvA",
+  "Reference": "nHBNU4xg9EWS_LcSIkGTiw/ndeyNNGNK0uHl6h6J7YpvA",
+  "ParentRef": "nHBNU4xg9EWS_LcSIkGTiw/KKzLPrx7KUmFR2-tPrvKQw",
+  "Created": "2025-10-15T16:53:44.5306396Z",
+  "Updated": "2025-10-15T16:53:44.5306396Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
